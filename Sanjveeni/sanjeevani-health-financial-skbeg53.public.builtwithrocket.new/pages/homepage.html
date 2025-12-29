@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sanjeevani Health Financial - Your trusted partner for insurance and investment solutions. Simplifying insurance, amplifying wealth for Indian families.">
+    <title>Sanjeevani Health Financial - Your Family's Financial Wellness Partner</title>
+    <link rel="stylesheet" href="../css/main.css">
+  <script type="module" async src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fsanjeevani5864back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.12"></script>
+  <script type="module" defer src="https://static.rocket.new/rocket-shot.js?v=0.0.2"></script>
+  </head>
+<body class="bg-background">
+    <!-- Navigation Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container-custom py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <a class='flex items-center gap-3' href='/pages/homepage'>
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="24" cy="24" r="22" fill="#2B5D7B" opacity="0.1"/>
+                        <path d="M24 8C15.163 8 8 15.163 8 24C8 32.837 15.163 40 24 40C32.837 40 40 32.837 40 24C40 15.163 32.837 8 24 8ZM24 12C30.627 12 36 17.373 36 24C36 30.627 30.627 36 24 36C17.373 36 12 30.627 12 24C12 17.373 17.373 12 24 12ZM23 16V25H28V28H20V16H23Z" fill="#2B5D7B"/>
+                        <path d="M24 18C25.657 18 27 19.343 27 21C27 22.657 25.657 24 24 24C22.343 24 21 22.657 21 21C21 19.343 22.343 18 24 18Z" fill="#F4A261"/>
+                    </svg>
+                    <div>
+                        <h1 class="text-xl font-headline font-bold text-primary">Sanjeevani</h1>
+                        <p class="text-xs text-text-secondary">Health Financial</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center gap-8">
+                    <a class='text-primary font-semibold' href='/pages/homepage'>Home</a>
+                    <a class='text-text-secondary hover:text-primary transition-colors' href='/pages/insurance_solutions_hub'>Insurance</a>
+                    <a class='text-text-secondary hover:text-primary transition-colors' href='/pages/investment_services_center'>Investments</a>
+                    <a class='text-text-secondary hover:text-primary transition-colors' href='/pages/about_sanjeevani'>About Us</a>
+                    <a class='text-text-secondary hover:text-primary transition-colors' href='/pages/client_success_stories'>Success Stories</a>
+                    <a class='btn btn-primary' href='/pages/get_started_portal'>Get Started</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="lg:hidden p-2 text-primary">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div id="mobileMenu" class="hidden lg:hidden mt-4 pb-4 border-t border-border-light pt-4">
+                <div class="flex flex-col gap-4">
+                    <a class='text-primary font-semibold' href='/pages/homepage'>Home</a>
+                    <a class='text-text-secondary hover:text-primary transition-colors' href='/pages/insurance_solutions_hub'>Insurance</a>
+                    <a class='text-text-secondary hover:text-primary transition-colors' href='/pages/investment_services_center'>Investments</a>
+                    <a class='text-text-secondary hover:text-primary transition-colors' href='/pages/about_sanjeevani'>About Us</a>
+                    <a class='text-text-secondary hover:text-primary transition-colors' href='/pages/client_success_stories'>Success Stories</a>
+                    <a class='btn btn-primary w-full' href='/pages/get_started_portal'>Get Started</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Video Background -->
+    <section class="relative min-h-[600px] lg:min-h-[700px] flex items-center overflow-hidden">
+        <!-- Video Background -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1fa86d74c-1766579796808.png" 
+                 alt="Happy Indian family enjoying quality time together, representing financial security and peace of mind"
+                 class="w-full h-full object-cover"
+                 onerror="this.src='https://images.pexels.com/photos/1128318/pexels-photo-1128318.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+            <div class="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/70 to-transparent"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="container-custom relative z-10 py-16 lg:py-24">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 bg-accent/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6 animate-fade-in">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_18b071780-1766842045463.png" alt="IRDAI verified badge icon" class="w-5 h-5">
+                    <span class="text-sm font-medium text-white">IRDAI Registered & Certified</span>
+                </div>
+
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-headline font-bold text-white mb-6 animate-slide-up">
+                    Your Family's Financial Wellness is Our Mission
+                </h1>
+
+                <p class="text-lg md:text-xl text-white/90 mb-8 leading-relaxed animate-slide-up stagger-1">
+                    Simplifying insurance, amplifying wealth. India's most trusted financial wellness advisor combining insurance protection with wealth-building guidance for middle-class families.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4 animate-slide-up stagger-2">
+                    <a class='btn btn-accent text-lg px-8 py-4' href='/pages/get_started_portal'>
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_184764e6e-1766574424420.png" alt="Get started rocket icon" class="w-6 h-6">
+                        Start Your Journey
+                    </a>
+                    <a class='btn bg-white/20 backdrop-blur-sm text-white hover:bg-white/30 text-lg px-8 py-4' href='/pages/insurance_solutions_hub'>
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_102f21440-1766816935628.png" alt="Insurance protection shield icon" class="w-6 h-6">
+                        Explore Insurance
+                    </a>
+                </div>
+
+                <!-- Trust Indicators -->
+                <div class="mt-12 flex flex-wrap items-center gap-6 animate-fade-in stagger-3">
+                    <div class="flex items-center gap-2 text-white/90">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1326d7f6b-1764934209590.png" alt="Families protected icon" class="w-8 h-8">
+                        <div>
+                            <p class="text-2xl font-bold">50,000+</p>
+                            <p class="text-sm">Families Protected</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 text-white/90">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_16fabd380-1767000184048.png" alt="Claims processed rupee icon" class="w-8 h-8">
+                        <div>
+                            <p class="text-2xl font-bold">₹500 Cr+</p>
+                            <p class="text-sm">Claims Processed</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 text-white/90">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_12279ce16-1767000185442.png" alt="Investments facilitated portfolio icon" class="w-8 h-8">
+                        <div>
+                            <p class="text-2xl font-bold">₹1000 Cr+</p>
+                            <p class="text-sm">Investments Facilitated</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Intelligent Routing Questionnaire -->
+    <section class="section bg-surface">
+        <div class="container-custom">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-3xl md:text-4xl font-headline font-bold text-primary mb-4">
+                    Find Your Perfect Financial Solution
+                </h2>
+                <p class="text-lg text-text-secondary">
+                    Answer a few quick questions to get personalized recommendations tailored to your needs
+                </p>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <div class="card-elevated">
+                    <div id="questionnaireStep1" class="space-y-6">
+                        <h3 class="text-2xl font-headline font-semibold text-primary mb-6">What brings you to Sanjeevani today?</h3>
+                        
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <button onclick="showStep2('insurance')" class="group p-6 border-2 border-border hover:border-primary rounded-xl transition-all hover:shadow-md text-left">
+                                <div class="flex items-start gap-4">
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_19ee27f1a-1766561247678.png" alt="Insurance protection icon" class="w-12 h-12">
+                                    <div>
+                                        <h4 class="text-xl font-semibold text-primary mb-2 group-hover:text-secondary transition-colors">Insurance Protection</h4>
+                                        <p class="text-text-secondary">Secure your family's future with comprehensive coverage</p>
+                                    </div>
+                                </div>
+                            </button>
+
+                            <button onclick="showStep2('investment')" class="group p-6 border-2 border-border hover:border-primary rounded-xl transition-all hover:shadow-md text-left">
+                                <div class="flex items-start gap-4">
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_12167d573-1766817180172.png" alt="Investment growth icon" class="w-12 h-12">
+                                    <div>
+                                        <h4 class="text-xl font-semibold text-primary mb-2 group-hover:text-secondary transition-colors">Wealth Building</h4>
+                                        <p class="text-text-secondary">Grow your wealth through smart investment strategies</p>
+                                    </div>
+                                </div>
+                            </button>
+
+                            <button onclick="showStep2('comprehensive')" class="group p-6 border-2 border-border hover:border-primary rounded-xl transition-all hover:shadow-md text-left">
+                                <div class="flex items-start gap-4">
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_13d41e024-1767000185460.png" alt="Comprehensive planning icon" class="w-12 h-12">
+                                    <div>
+                                        <h4 class="text-xl font-semibold text-primary mb-2 group-hover:text-secondary transition-colors">Complete Financial Planning</h4>
+                                        <p class="text-text-secondary">Holistic approach to insurance and investments</p>
+                                    </div>
+                                </div>
+                            </button>
+
+                            <button onclick="showStep2('emergency')" class="group p-6 border-2 border-border hover:border-primary rounded-xl transition-all hover:shadow-md text-left">
+                                <div class="flex items-start gap-4">
+                                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ab4093c7-1767000193096.png" alt="Emergency coverage icon" class="w-12 h-12">
+                                    <div>
+                                        <h4 class="text-xl font-semibold text-primary mb-2 group-hover:text-secondary transition-colors">Emergency Coverage</h4>
+                                        <p class="text-text-secondary">Quick quotes for immediate protection needs</p>
+                                    </div>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="questionnaireStep2" class="hidden space-y-6">
+                        <button onclick="showStep1()" class="flex items-center gap-2 text-primary hover:text-secondary transition-colors mb-4">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ca787191-1766814956371.png" alt="Back arrow icon" class="w-5 h-5">
+                            Back
+                        </button>
+
+                        <h3 class="text-2xl font-headline font-semibold text-primary mb-6">Tell us about your situation</h3>
+                        
+                        <div class="space-y-4">
+                            <div>
+                                <label class="label">What's your current life stage?</label>
+                                <select class="input">
+                                    <option>Young Professional (22-30 years)</option>
+                                    <option>Starting a Family (30-40 years)</option>
+                                    <option>Growing Family (40-50 years)</option>
+                                    <option>Pre-Retirement (50-60 years)</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="label">Annual Household Income</label>
+                                <select class="input">
+                                    <option>₹3-5 Lakhs</option>
+                                    <option>₹5-10 Lakhs</option>
+                                    <option>₹10-15 Lakhs</option>
+                                    <option>₹15-25 Lakhs</option>
+                                    <option>₹25 Lakhs+</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="label">Do you currently have any insurance?</label>
+                                <div class="flex gap-4">
+                                    <label class="flex items-center gap-2 cursor-pointer">
+                                        <input type="radio" name="hasInsurance" value="yes" class="w-4 h-4 text-primary">
+                                        <span>Yes</span>
+                                    </label>
+                                    <label class="flex items-center gap-2 cursor-pointer">
+                                        <input type="radio" name="hasInsurance" value="no" class="w-4 h-4 text-primary">
+                                        <span>No</span>
+                                    </label>
+                                    <label class="flex items-center gap-2 cursor-pointer">
+                                        <input type="radio" name="hasInsurance" value="unsure" class="w-4 h-4 text-primary">
+                                        <span>Not Sure</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <a class='btn btn-primary w-full mt-6' href='/pages/get_started_portal'>
+                                Get Personalized Recommendations
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Tools Section -->
+    <section class="section">
+        <div class="container-custom">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-3xl md:text-4xl font-headline font-bold text-primary mb-4">
+                    Smart Financial Tools
+                </h2>
+                <p class="text-lg text-text-secondary">
+                    Get instant insights with our intelligent calculators and assessment tools
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Insurance Calculator -->
+                <div class="card group hover:scale-105 transition-transform">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-16 bg-primary-50 rounded-xl flex items-center justify-center group-hover:bg-primary-100 transition-colors">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_16b49daa6-1767000196023.png" alt="Insurance calculator icon" class="w-10 h-10">
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary">Coverage Calculator</h3>
+                    </div>
+                    <p class="text-text-secondary mb-6">Calculate the right insurance coverage for your family's needs</p>
+                    <div class="space-y-3">
+                        <input type="number" placeholder="Monthly Income (₹)" class="input">
+                        <input type="number" placeholder="Number of Dependents" class="input">
+                        <button class="btn btn-primary w-full">Calculate Coverage</button>
+                    </div>
+                </div>
+
+                <!-- Investment Goal Calculator -->
+                <div class="card group hover:scale-105 transition-transform">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-16 bg-secondary-50 rounded-xl flex items-center justify-center group-hover:bg-secondary-100 transition-colors">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_18ba9e4dc-1764931807370.png" alt="Investment goal target icon" class="w-10 h-10">
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary">Goal Planner</h3>
+                    </div>
+                    <p class="text-text-secondary mb-6">Plan your investments to achieve your financial goals</p>
+                    <div class="space-y-3">
+                        <input type="number" placeholder="Target Amount (₹)" class="input">
+                        <input type="number" placeholder="Time Period (Years)" class="input">
+                        <button class="btn btn-secondary w-full">Plan Investment</button>
+                    </div>
+                </div>
+
+                <!-- Emergency Quote -->
+                <div class="card group hover:scale-105 transition-transform">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-16 h-16 bg-accent-50 rounded-xl flex items-center justify-center group-hover:bg-accent-100 transition-colors">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1c6748421-1764924314420.png" alt="Quick quote lightning icon" class="w-10 h-10">
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary">Quick Quote</h3>
+                    </div>
+                    <p class="text-text-secondary mb-6">Get instant insurance quotes in under 60 seconds</p>
+                    <div class="space-y-3">
+                        <select class="input">
+                            <option>Health Insurance</option>
+                            <option>Motor Insurance</option>
+                            <option>Travel Insurance</option>
+                            <option>Accidental Insurance</option>
+                        </select>
+                        <input type="number" placeholder="Your Age" class="input">
+                        <button class="btn btn-accent w-full">Get Instant Quote</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partner Trust Section -->
+    <section class="section bg-surface">
+        <div class="container-custom">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-3xl md:text-4xl font-headline font-bold text-primary mb-4">
+                    Trusted by India's Leading Insurers
+                </h2>
+                <p class="text-lg text-text-secondary">
+                    We partner with top-rated insurance providers to bring you the best coverage options
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8 items-center">
+                <div class="flex items-center justify-center p-6 bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1b602380f-1765176453300.png" 
+                         alt="Tata AIG insurance company logo" 
+                         class="h-12 object-contain grayscale hover:grayscale-0 transition-all"
+                         onerror="this.src='https://images.pexels.com/photos/6863332/pexels-photo-6863332.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                </div>
+                <div class="flex items-center justify-center p-6 bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1a378ca31-1765865811953.png" 
+                         alt="CARE Health insurance company logo" 
+                         class="h-12 object-contain grayscale hover:grayscale-0 transition-all"
+                         onerror="this.src='https://images.pexels.com/photos/6863332/pexels-photo-6863332.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                </div>
+                <div class="flex items-center justify-center p-6 bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_150378b9f-1766310813762.png" 
+                         alt="Niva Bupa insurance company logo" 
+                         class="h-12 object-contain grayscale hover:grayscale-0 transition-all"
+                         onerror="this.src='https://images.pexels.com/photos/6863332/pexels-photo-6863332.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                </div>
+                <div class="flex items-center justify-center p-6 bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1c9d56d34-1766571809429.png" 
+                         alt="ICICI Lombard insurance company logo" 
+                         class="h-12 object-contain grayscale hover:grayscale-0 transition-all"
+                         onerror="this.src='https://images.pexels.com/photos/6863332/pexels-photo-6863332.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                </div>
+                <div class="flex items-center justify-center p-6 bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_184a98241-1766856639377.png" 
+                         alt="HDFC ERGO insurance company logo" 
+                         class="h-12 object-contain grayscale hover:grayscale-0 transition-all"
+                         onerror="this.src='https://images.pexels.com/photos/6863332/pexels-photo-6863332.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                </div>
+            </div>
+
+            <!-- Certifications -->
+            <div class="mt-12 flex flex-wrap justify-center items-center gap-8">
+                <div class="flex items-center gap-3 bg-white px-6 py-3 rounded-lg shadow-sm">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_18b071780-1766842045463.png" alt="IRDAI certification badge" class="w-8 h-8">
+                    <span class="font-semibold text-primary">IRDAI Registered</span>
+                </div>
+                <div class="flex items-center gap-3 bg-white px-6 py-3 rounded-lg shadow-sm">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_18d6d6aa7-1764670090460.png" alt="ISO certification badge" class="w-8 h-8">
+                    <span class="font-semibold text-primary">ISO Certified</span>
+                </div>
+                <div class="flex items-center gap-3 bg-white px-6 py-3 rounded-lg shadow-sm">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1fc5883f0-1766923715587.png" alt="Industry award badge" class="w-8 h-8">
+                    <span class="font-semibold text-primary">Award Winning</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="section">
+        <div class="container-custom">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-3xl md:text-4xl font-headline font-bold text-primary mb-4">
+                    Comprehensive Financial Solutions
+                </h2>
+                <p class="text-lg text-text-secondary">
+                    From protection to prosperity, we cover every aspect of your financial journey
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Health Insurance -->
+                <a class='card group hover:shadow-lg transition-all' href='/pages/insurance_solutions_hub'>
+                    <div class="w-16 h-16 bg-primary-50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary-100 transition-colors">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1cc1b8574-1766574910965.png" alt="Health insurance medical book icon" class="w-10 h-10">
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Health Insurance</h3>
+                    <p class="text-text-secondary mb-4">Comprehensive medical coverage for you and your family with cashless hospitalization</p>
+                    <span class="text-secondary font-semibold flex items-center gap-2">
+                        Explore Plans
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ff761611-1766727839230.png" alt="Forward arrow icon" class="w-4 h-4">
+                    </span>
+                </a>
+
+                <!-- Motor Insurance -->
+                <a class='card group hover:shadow-lg transition-all' href='/pages/insurance_solutions_hub'>
+                    <div class="w-16 h-16 bg-primary-50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary-100 transition-colors">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1642c49ce-1767000184446.png" alt="Motor insurance car icon" class="w-10 h-10">
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Motor Insurance</h3>
+                    <p class="text-text-secondary mb-4">Complete protection for your vehicle with instant claim settlement and roadside assistance</p>
+                    <span class="text-secondary font-semibold flex items-center gap-2">
+                        Get Quote
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ff761611-1766727839230.png" alt="Forward arrow icon" class="w-4 h-4">
+                    </span>
+                </a>
+
+                <!-- Travel Insurance -->
+                <a class='card group hover:shadow-lg transition-all' href='/pages/insurance_solutions_hub'>
+                    <div class="w-16 h-16 bg-primary-50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary-100 transition-colors">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_12f7a0b4c-1765951379222.png" alt="Travel insurance airplane icon" class="w-10 h-10">
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Travel Insurance</h3>
+                    <p class="text-text-secondary mb-4">Worry-free travel with coverage for medical emergencies, trip cancellations, and more</p>
+                    <span class="text-secondary font-semibold flex items-center gap-2">
+                        Learn More
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ff761611-1766727839230.png" alt="Forward arrow icon" class="w-4 h-4">
+                    </span>
+                </a>
+
+                <!-- Stock Market -->
+                <a class='card group hover:shadow-lg transition-all' href='/pages/investment_services_center'>
+                    <div class="w-16 h-16 bg-secondary-50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-secondary-100 transition-colors">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1bdf3f62e-1765025173677.png" alt="Stock market trading icon" class="w-10 h-10">
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Stock Market</h3>
+                    <p class="text-text-secondary mb-4">Expert guidance for equity investments with research-backed recommendations</p>
+                    <span class="text-secondary font-semibold flex items-center gap-2">
+                        Start Investing
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ff761611-1766727839230.png" alt="Forward arrow icon" class="w-4 h-4">
+                    </span>
+                </a>
+
+                <!-- Mutual Funds -->
+                <a class='card group hover:shadow-lg transition-all' href='/pages/investment_services_center'>
+                    <div class="w-16 h-16 bg-secondary-50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-secondary-100 transition-colors">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1b95998c4-1767000193208.png" alt="Mutual funds accounting icon" class="w-10 h-10">
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Mutual Funds</h3>
+                    <p class="text-text-secondary mb-4">Diversified portfolio management with SIP options starting from ₹500</p>
+                    <span class="text-secondary font-semibold flex items-center gap-2">
+                        Explore Funds
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ff761611-1766727839230.png" alt="Forward arrow icon" class="w-4 h-4">
+                    </span>
+                </a>
+
+                <!-- Group Insurance -->
+                <a class='card group hover:shadow-lg transition-all' href='/pages/insurance_solutions_hub'>
+                    <div class="w-16 h-16 bg-primary-50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary-100 transition-colors">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_112885b42-1767000184332.png" alt="Group insurance team icon" class="w-10 h-10">
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Group Insurance</h3>
+                    <p class="text-text-secondary mb-4">Comprehensive employee benefits and corporate insurance solutions</p>
+                    <span class="text-secondary font-semibold flex items-center gap-2">
+                        For Businesses
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ff761611-1766727839230.png" alt="Forward arrow icon" class="w-4 h-4">
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Success Highlight -->
+    <section class="section bg-gradient-to-br from-primary to-secondary text-white">
+        <div class="container-custom">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-headline font-bold mb-6">
+                        Real Stories, Real Impact
+                    </h2>
+                    <p class="text-lg text-white/90 mb-8">
+                        Discover how Sanjeevani has helped thousands of Indian families achieve financial security and build lasting wealth
+                    </p>
+                    
+                    <div class="space-y-6 mb-8">
+                        <div class="flex items-start gap-4">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_12bd99a2a-1765968308467.png" alt="Success checkmark icon" class="w-8 h-8 flex-shrink-0">
+                            <div>
+                                <h4 class="font-semibold text-lg mb-1">₹2.5 Cr Claim Settled</h4>
+                                <p class="text-white/80">Helped the Sharma family during critical medical emergency</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_12bd99a2a-1765968308467.png" alt="Success checkmark icon" class="w-8 h-8 flex-shrink-0">
+                            <div>
+                                <h4 class="font-semibold text-lg mb-1">25% Returns Achieved</h4>
+                                <p class="text-white/80">Guided the Patels to their dream home through smart investments</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_12bd99a2a-1765968308467.png" alt="Success checkmark icon" class="w-8 h-8 flex-shrink-0">
+                            <div>
+                                <h4 class="font-semibold text-lg mb-1">Complete Protection</h4>
+                                <p class="text-white/80">Secured 500+ employees with comprehensive group insurance</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a class='btn bg-white text-primary hover:bg-white/90' href='/pages/client_success_stories'>
+                        Read More Success Stories
+                    </a>
+                </div>
+
+                <div class="relative">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1fa86d74c-1766579796808.png" 
+                         alt="Happy Indian family celebrating financial success and security together"
+                         class="rounded-2xl shadow-2xl"
+                         onerror="this.src='https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                    <div class="absolute -bottom-6 -left-6 bg-accent text-white p-6 rounded-xl shadow-xl">
+                        <p class="text-4xl font-bold mb-1">4.9/5</p>
+                        <p class="text-sm">Client Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section">
+        <div class="container-custom">
+            <div class="card-elevated text-center max-w-4xl mx-auto bg-gradient-to-br from-surface to-white">
+                <h2 class="text-3xl md:text-4xl font-headline font-bold text-primary mb-4">
+                    Ready to Secure Your Family's Future?
+                </h2>
+                <p class="text-lg text-text-secondary mb-8 max-w-2xl mx-auto">
+                    Join 50,000+ families who trust Sanjeevani for their financial wellness. Get personalized recommendations from our expert advisors today.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a class='btn btn-primary text-lg px-8 py-4' href='/pages/get_started_portal'>
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1e4c5f265-1766065983702.png" alt="Phone consultation icon" class="w-6 h-6">
+                        Book Free Consultation
+                    </a>
+                    <a class='btn btn-outline text-lg px-8 py-4' href='/pages/insurance_solutions_hub'>
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1b7fbd49e-1766036505327.png" alt="Search explore icon" class="w-6 h-6">
+                        Explore Solutions
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-900 text-white py-12">
+        <div class="container-custom">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <svg width="40" height="40" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="22" fill="white" opacity="0.1"/>
+                            <path d="M24 8C15.163 8 8 15.163 8 24C8 32.837 15.163 40 24 40C32.837 40 40 32.837 40 24C40 15.163 32.837 8 24 8ZM24 12C30.627 12 36 17.373 36 24C36 30.627 30.627 36 24 36C17.373 36 12 30.627 12 24C12 17.373 17.373 12 24 12Z" fill="white"/>
+                            <path d="M24 18C25.657 18 27 19.343 27 21C27 22.657 25.657 24 24 24C22.343 24 21 22.657 21 21C21 19.343 22.343 18 24 18Z" fill="#F4A261"/>
+                        </svg>
+                        <div>
+                            <h3 class="text-lg font-headline font-bold">Sanjeevani</h3>
+                            <p class="text-sm text-white/70">Health Financial</p>
+                        </div>
+                    </div>
+                    <p class="text-white/70 text-sm">
+                        Your trusted partner for comprehensive insurance and investment solutions across India.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a class='text-white/70 hover:text-white transition-colors' href='/pages/about_sanjeevani'>About Us</a></li>
+                        <li><a class='text-white/70 hover:text-white transition-colors' href='/pages/insurance_solutions_hub'>Insurance Solutions</a></li>
+                        <li><a class='text-white/70 hover:text-white transition-colors' href='/pages/investment_services_center'>Investment Services</a></li>
+                        <li><a class='text-white/70 hover:text-white transition-colors' href='/pages/client_success_stories'>Success Stories</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="font-semibold mb-4">Our Services</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a class='text-white/70 hover:text-white transition-colors' href='/pages/insurance_solutions_hub'>Health Insurance</a></li>
+                        <li><a class='text-white/70 hover:text-white transition-colors' href='/pages/insurance_solutions_hub'>Motor Insurance</a></li>
+                        <li><a class='text-white/70 hover:text-white transition-colors' href='/pages/insurance_solutions_hub'>Travel Insurance</a></li>
+                        <li><a class='text-white/70 hover:text-white transition-colors' href='/pages/investment_services_center'>Mutual Funds</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="font-semibold mb-4">Get in Touch</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-2">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1fc08521c-1764649029675.png" alt="Phone contact icon" class="w-5 h-5 flex-shrink-0">
+                            <span class="text-white/70">1800-123-4567</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_131adf3bf-1766489753926.png" alt="Email contact icon" class="w-5 h-5 flex-shrink-0">
+                            <span class="text-white/70">support@sanjeevani.in</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1263f966d-1766595347304.png" alt="Location marker icon" class="w-5 h-5 flex-shrink-0">
+                            <span class="text-white/70">Mumbai, Maharashtra, India</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-white/70">© 2025 Sanjeevani Health Financial. All Rights Reserved.</p>
+                <div class="flex items-center gap-4">
+                    <a href="javascript:void(0)" class="text-white/70 hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="javascript:void(0)" class="text-white/70 hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky CTA Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <a class='btn btn-accent shadow-xl hover:shadow-2xl flex items-center gap-2 animate-pulse' href='/pages/get_started_portal'>
+            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_184e738f3-1766764864276.png" alt="Chat consultation icon" class="w-6 h-6">
+            <span class="hidden sm:inline">Book Consultation</span>
+        </a>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Questionnaire Navigation
+        function showStep2(type) {
+            document.getElementById('questionnaireStep1').classList.add('hidden');
+            document.getElementById('questionnaireStep2').classList.remove('hidden');
+        }
+
+        function showStep1() {
+            document.getElementById('questionnaireStep1').classList.remove('hidden');
+            document.getElementById('questionnaireStep2').classList.add('hidden');
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
